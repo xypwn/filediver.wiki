@@ -32,7 +32,7 @@ Extract the Super Earth anthem as mp3:
 Extract the DP-00 Tactical armor set:
 Combine several models into one file, then import into Blender with Thejudsub's accurate shader applied.
 
-See [Links](#links) for a document with known archive IDs.
+See [README.md/Links](https://github.com/xypwn/filediver?tab=readme-ov-file#links) for a document with known archive IDs.
 
 Requires [Helper Scripts](#helper-scripts-scripts_dist) to be downloaded and unzipped to the same folder filediver is:
 ```sh
