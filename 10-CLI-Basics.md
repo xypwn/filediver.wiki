@@ -1,6 +1,6 @@
-## TODO: Overview of how options and config work
+**TODO: Overview of how options and config work**
 
-## Here are some example commands
+## Example commands
 
 **(you can use right-click to paste your current clipboard to the PowerShell terminal)**
 
