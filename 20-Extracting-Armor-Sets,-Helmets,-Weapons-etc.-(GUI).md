@@ -1,5 +1,5 @@
 # Prerequisites
-- Filediver GUI (recent version) with latest ScriptsDist extension
+- [Filediver GUI](https://github.com/xypwn/filediver?tab=readme-ov-file#filediver-gui-experimental) (recent version) with latest ScriptsDist extension
 - Blender
 - [HD 2 Archive Labelling](https://docs.google.com/spreadsheets/d/1oQys_OI5DWou4GeRE3mW56j7BIi4M7KftBIPAl1ULFw) document
 
