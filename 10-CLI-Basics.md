@@ -31,5 +31,5 @@ See [README.md/Links](https://github.com/xypwn/filediver?tab=readme-ov-file#link
 
 Requires [Helper Scripts](#helper-scripts-scripts_dist) to be downloaded and unzipped to the same folder filediver is:
 ```sh
-./filediver --unit-single-file --model-format blend -t "0x3d8cf2088ed56091" -i "0x76cf8e26aad1bf7e.unit" -o "extracted/DP-00-Tactical/"
+./filediver -T unit --unit-single-file --model-format blend -t "0x3d8cf2088ed56091" -i "0x76cf8e26aad1bf7e.unit" -o "extracted/DP-00-Tactical/"
 ```
