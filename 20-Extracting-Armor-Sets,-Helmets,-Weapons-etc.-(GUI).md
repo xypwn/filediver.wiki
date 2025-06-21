@@ -19,12 +19,11 @@ Armor sets, helmets, weapons etc. are basically just a collection of `unit` file
 ### 4. Check "Select all for export".
 ![image](https://github.com/user-attachments/assets/cb7f4a3b-2397-4b7e-bd7e-8bd25877108d)
 
-### 4.5. OPTIONAL: If you want to add another resource (e.g. a helmet to an armor set), click "Deselect all" in the archive filter, then repeat steps 2-4.
-![image](https://github.com/user-attachments/assets/43bcf791-f1ae-42ad-91ee-3e823842d36c)
+### 4.5. OPTIONAL: If you want to add another resource (e.g. a helmet to an armor set), simply repeat steps 2-4. DO NOT DESELECT ANY ARCHIVES BEFORE EXPORTING (the exporter relies on certain data deduced from the selected archives).
 ![image](https://github.com/user-attachments/assets/f412c3f8-a6c8-4246-9c80-6d82bbcc7d4e)
 
-### 5. In the extractor config, under "unit", set "format" to "blend" and check the "single_glb" option.
-![image](https://github.com/user-attachments/assets/8b0c1308-8b2d-47ee-ad3a-f27a99881179)
+### 5. In the extractor config, under "Unit", check "SingleFile" and make sure "Model"->"Format" is "blend".
+![image](https://github.com/user-attachments/assets/cf3c9ada-b7e1-4199-80ff-c67bbd26b74b)
 
 ### 6. In the export view, create and select a new folder for the armor set.
 ![image](https://github.com/user-attachments/assets/45ac83b3-eaf3-414c-beeb-4b0c307aa155)
