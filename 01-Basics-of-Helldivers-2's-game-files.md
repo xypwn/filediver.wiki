@@ -22,4 +22,4 @@ Each game file can be composed of different sections:
 - **stream:** streamable CPU resources (e.g. audio data)
 - **gpu_resources:** streamable GPU resources (e.g. 3D mesh geometry data)
 
-This is also why you'll see up to three different output files for each game file when extracting as "source" (=raw) in Filediver.
+This is also why you'll see up to three different output files for each game file when extracting as "raw" in Filediver.
