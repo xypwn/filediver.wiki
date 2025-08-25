@@ -1,5 +1,11 @@
 **TODO: Overview of how options and config work**
 
+## Running
+### Windows
+Navigate to the `filediver` folder (the one containing `filediver.exe`). `SHIFT`+`Right-Click` **in** the folder and select "Open in PowerShell".
+
+In PowerShell, run `./filediver -h` to get a list of options.
+
 ## Example commands
 
 **(you can use right-click to paste your current clipboard to the PowerShell terminal)**
