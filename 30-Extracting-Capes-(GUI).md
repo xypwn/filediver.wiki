@@ -41,5 +41,5 @@ When you select a cape model and a cape's archive, Filediver will extract the te
 <img width="660" height="589" alt="image" src="https://github.com/user-attachments/assets/b473c63e-68eb-4230-8a20-e8d2d49bd8b1" />
 
 ## Known Issues
-* Some capes do not work correctly with the material - the Ingress-81 cape specifically does not display correctly
+* A couple of capes do not work correctly with the material - the Ingress-81 cape specifically does not display correctly
 * The game has a few unused capes with the same names as real capes. Beacon of Mercy is one such case in version 01.006.300, there may be others in later versions.
